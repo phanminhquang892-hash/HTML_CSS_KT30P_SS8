@@ -41,7 +41,7 @@ body {
 .menu a:hover {
     background: #0284c7;
     color: white;
-    transform: translateY(-3px) scale(1.08);
+    transform:  scale(1.08);
 }
 
 .main {
@@ -66,3 +66,4 @@ body {
     text-align: center;
     padding: 25px;
 }
+
